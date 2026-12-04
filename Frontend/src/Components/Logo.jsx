@@ -1,6 +1,5 @@
 import { Wrench, Zap } from "lucide-react";
 import { Link } from "react-router-dom";
-
 export default function Logo({ dark = false }) {
   return (
     <Link to="/" className="flex items-center gap-2.5">

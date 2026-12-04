@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import Logo from "./Logo";
-
 export default function Footer() {
   return (
     <footer className="border-t border-slate-200 bg-white">

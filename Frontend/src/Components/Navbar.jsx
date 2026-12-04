@@ -2,7 +2,6 @@ import { Menu, X } from "lucide-react";
 import { Link, NavLink } from "react-router-dom";
 import { useState } from "react";
 import Logo from "./Logo";
-
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   return (
